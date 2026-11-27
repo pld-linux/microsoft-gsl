@@ -5,13 +5,13 @@
 Summary:	Microsoft GSL: Guidelines Support Library
 Summary(pl.UTF-8):	Microsoft GSL - biblioteka wspierająca wskazania C++ Foundation
 Name:		microsoft-gsl
-Version:	4.2.1
+Version:	5.0.1
 Release:	1
 License:	MIT
 Group:		Libraries
 #Source0Download: https://github.com/microsoft/GSL/releases
 Source0:	https://github.com/microsoft/GSL/archive/v%{version}/GSL-%{version}.tar.gz
-# Source0-md5:	ae93f67a036c15d8787ab6461c35de6d
+# Source0-md5:	054de39bd095c035f7d353cbf22e0e77
 URL:		https://github.com/microsoft/GSL
 BuildRequires:	cmake >= 3.14
 BuildRequires:	rpmbuild(macros) >= 1.605
